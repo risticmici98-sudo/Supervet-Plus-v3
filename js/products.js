@@ -443,10 +443,34 @@ function syncFirstRowHeight() {
   var grid = document.getElementById("allGrid");
   if (!grid) return;
   grid.style.gridAutoRows = "";
-  if (window.matchMedia("(max-width: 767px)").matches) return;
+  if (window.matchMedia("(max-width: 767px)").matches) { syncMobileHeadSpace(grid); return; }
   var top = grid.getBoundingClientRect().top;
   var remaining = Math.round(window.innerHeight - top);
   grid.style.gridAutoRows = (remaining > 80 ? remaining : 80) + "px";
+}
+
+/* Telefon: prvi red kartica mora biti potpuno vidljiv na prvom ekranu, a
+   drugi red počinje tek ispod donje ivice ekrana (bez virenja). Razmaci
+   između elemenata uvodnog dela (oznaka, naslov, tekst ispod, "Kategorije",
+   dugmad kategorija) se povećavaju — razmerno visini ekrana, ne fiksno —
+   dok uvodni deo + prvi red kartica tačno ne popune ekran ispod zaglavlja.
+   Veličina kartica, dugmadi i teksta se ne menja, samo razmaci među njima. */
+function syncMobileHeadSpace(grid) {
+  grid.style.paddingTop = "";
+  var heroRow = document.querySelector(".pp-hero__row");
+  var allproducts = document.querySelector(".allproducts");
+  var catsLabel = document.querySelector(".pp-cats__label");
+  var sidebar = document.querySelector(".pp-collections__sidebar");
+  var targets = [
+    { el: heroRow, prop: "gap" },
+    { el: heroRow, prop: "marginBottom" },
+    { el: allproducts, prop: "paddingTop" },
+    { el: catsLabel, prop: "marginBottom" },
+    { el: sidebar, prop: "marginBottom" }
+  ];
+  targets.forEach(function (t) { if (t.el) t.el.style[t.prop] = ""; });
+
+  // Natural mobile scrolling; never distribute a spare screen across the header.
 }
 window.addEventListener("resize", function () {
   if (document.getElementById("allGrid")) syncFirstRowHeight();

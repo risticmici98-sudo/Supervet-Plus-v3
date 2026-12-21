@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sr">
+<html lang="sr" class="home-page">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,8 +13,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/style.css?v=20261219responsive12" />
+  <link rel="stylesheet" href="css/style.css?v=20261221ps6" />
+  <link rel="stylesheet" href="css/home-mobile.css?v=20261221home12" media="(max-width: 767px)" />
   <noscript><style>.reveal, [data-reveal] { opacity: 1 !important; transform: none !important; }</style></noscript>
+  <link rel="stylesheet" href="css/mobile-buttons.css?v=20261221buttons1" media="(max-width: 767px)" />
+  <link rel="stylesheet" href="css/service-buttons.css?v=20261221equal1" />
+  <link rel="stylesheet" href="css/mobile-refinements.css?v=20261221fit1" media="(max-width: 767px)" />
+  <link rel="stylesheet" href="css/mobile-menu.css?v=20261221menu1" media="(max-width: 1099px)" />
 </head>
 <body>
   <a class="skip-link" href="#proizvodi" data-i18n="skip">Preskoči na proizvode</a>
@@ -67,7 +72,7 @@
         <div class="hero__copy">
           <div class="hero__heading">
             <h1 class="hero__title reveal-up" data-i18n="hero_title">Od ideje do police</h1>
-            <p class="hero__sub reveal-up" data-i18n-html="hero_sub">Proizvodimo prirodne preparate za ljubimce,<br>pod našim ili vašim imenom</p>
+            <p class="hero__sub reveal-up" data-i18n-html="hero_sub">Proizvodimo prirodne preparate <span class="hero__sub-br--mobile"><br></span>za ljubimce,<br>pod našim ili vašim imenom</p>
           </div>
 
           <div class="hero__btns reveal-up">
@@ -116,7 +121,7 @@
         </div>
       </div>
 
-      <picture style="display:contents"><source media="(max-width: 767px)" srcset="assets/images/hero-telefon.webp" width="523" height="655" />
+      <picture style="display:contents"><source media="(max-width: 767px)" srcset="assets/images/hero-telefon.webp?v=20261220home10" width="895" height="1120" />
       <img class="hero__img" src="assets/images/hero-svetli.webp" alt="Supervet Plus prirodni preparati za ljubimce — mačka, pas i proizvodi" data-i18n-alt="hero_img_alt" width="1493" height="640" fetchpriority="high" decoding="async" />
       </picture>
     </section>
@@ -180,7 +185,7 @@
         <div class="biz__text">
           <div class="biz__top">
             <h2 class="biz__title sec-title" data-reveal data-i18n-html="biz_title">Zajedno <em>rastemo.</em></h2>
-            <p class="biz__sub sec-sub" data-reveal data-i18n="biz_sub">Prirodna kozmetika za ljubimce i pouzdan partner za Vaš biznis.</p>
+            <p class="biz__sub sec-sub" data-reveal data-i18n-html="biz_sub">Prirodna kozmetika za ljubimce <span class="biz__sub-br--mobile"><br></span>i pouzdan partner <span class="biz__sub-nowrap">za Vaš biznis.</span></p>
           </div>
 
           <ul class="biz__list">
@@ -466,7 +471,7 @@
               </div>
             </div>
             <div class="kontakt__map">
-              <iframe src="https://maps.google.com/maps?q=Oslobodjenja+10,+Sabac,+Serbia&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa — Oslobođenja 10, Šabac"></iframe>
+              <iframe src="https://maps.google.com/maps?q=Oslobodjenja+10,+Sabac,+Serbia&t=&z=16&ie=UTF8&iwloc=&output=embed" referrerpolicy="no-referrer-when-downgrade" title="Mapa — Oslobođenja 10, Šabac"></iframe>
             </div>
           </div>
         </div>
@@ -562,8 +567,9 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js?v=20261219t"></script>
-  <script src="js/products.js?v=20261219f"></script>
-  <script src="js/main.js?v=20261219responsive12"></script>
+  <script src="js/i18n.js?v=20261220home10"></script>
+  <script src="js/products.js?v=20261220merge10"></script>
+  <script src="js/main.js?v=20261220merge1"></script>
+  <script src="js/home-mobile.js?v=20261220home10"></script>
 </body>
 </html>

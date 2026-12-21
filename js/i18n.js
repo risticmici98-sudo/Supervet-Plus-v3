@@ -41,7 +41,7 @@ window.I18N = {
 
     /* Hero */
     hero_title: "Od ideje do police",
-    hero_sub: "Proizvodimo prirodne preparate za ljubimce,<br>pod našim ili vašim imenom",
+    hero_sub: "Proizvodimo prirodne preparate <span class=\"hero__sub-br--mobile\"><br></span>za ljubimce,<br>pod našim ili vašim imenom",
     hero_kicker: "Gradimo uspešnu saradnju",
     hero_tag_1: "Prodavnice i saloni",
     hero_tag_2: "Distributeri",
@@ -66,7 +66,7 @@ window.I18N = {
     /* Sekcija: Poslovna saradnja */
     biz_eyebrow: "POSLOVNA SARADNJA",
     biz_title: "Zajedno <em>rastemo.</em>",
-    biz_sub: "Prirodna kozmetika za ljubimce i pouzdan partner za Vaš biznis.",
+    biz_sub: "Prirodna kozmetika za ljubimce <span class=\"biz__sub-br--mobile\"><br></span>i pouzdan partner <span class=\"biz__sub-nowrap\">za Vaš biznis.</span>",
     biz_i1_t: "Prodavnice i veterinarske apoteke",
     biz_i1_d: "Provereni kozmetički i higijenski proizvodi za Vaše police",
     biz_i2_t: "Grooming saloni",
@@ -144,9 +144,9 @@ window.I18N = {
     /* Stranica Svi proizvodi */
     pp_eyebrow: "SVI PROIZVODI",
     pp_cats_label: "KATEGORIJE",
-    pp_title: "Prirodni proizvodi za Vaše ljubimce",
+    pp_title: "Prirodni proizvodi <br class=\"pp-mobile-break\">za Vaše ljubimce",
     pp_intro: "Naša linija za negu, zaštitu i higijenu. Pravimo je od sastojaka bezbednih za životinje i ljude.",
-    pp_hero_sub: "Supervet plus proizvodi su nastali kao rezultat dugogodišnjeg rada<br>u oblasti veterine, nege i higijene kućnih ljubimaca.",
+    pp_hero_sub: "Supervet plus proizvodi su nastali kao rezultat dugogodišnjeg rada <br>u oblasti veterine, nege i higijene kućnih ljubimaca.",
     pp_filter_label: "Filter po kategoriji",
     dist_title: "Distribucija",
     dist_text: "Radimo sa prodavnicama, veterinarskim apotekama, grooming salonima i distributerima.<br>Javite nam se za uslove saradnje.",
@@ -456,7 +456,7 @@ window.I18N = {
     pp_cats_label: "CATEGORIES",
     pp_title: "Natural products for your pets",
     pp_intro: "Our range for care, protection and home hygiene. We make it from ingredients that are safe for animals and people.",
-    pp_hero_sub: "Supervet Plus products are the result of years of work<br>in veterinary care, pet grooming and hygiene.",
+    pp_hero_sub: "Supervet Plus products are the result of years of work <br>in veterinary care, pet grooming and hygiene.",
     pp_filter_label: "Filter by category",
     dist_title: "Distribution",
     dist_text: "We work with pet shops, clinics and salons that want our products on their shelves. Get in touch for terms.",
@@ -758,7 +758,7 @@ window.I18N = {
     pp_cats_label: "КАТЕГОРИИ",
     pp_title: "Натуральные продукты для ваших питомцев",
     pp_intro: "Наша линейка для ухода, защиты и домашней гигиены. Мы делаем её из ингредиентов, безопасных для животных и людей.",
-    pp_hero_sub: "Продукты Supervet Plus — результат многолетней работы<br>в области ветеринарии, ухода и гигиены домашних питомцев.",
+    pp_hero_sub: "Продукты Supervet Plus — результат многолетней работы <br>в области ветеринарии, ухода и гигиены домашних питомцев.",
     pp_filter_label: "Фильтр по категории",
     dist_title: "Дистрибуция",
     dist_text: "Мы работаем с зоомагазинами, клиниками и салонами, которые хотят видеть наши продукты на своих полках. Свяжитесь с нами по поводу условий.",

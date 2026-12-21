@@ -10,13 +10,37 @@ document.addEventListener("DOMContentLoaded", function () {
     setTimeout(function () { hero.classList.add("is-zoomed"); }, 300);
   }
 
+  /* ----- 2. Telefon: koraci odmah iza uvoda; desktop zadržava izvorni redosled. ----- */
+  var mobileQuery = window.matchMedia("(max-width: 767px)");
+  var stepsSection = document.getElementById("psSteps");
+  var modelsSection = document.getElementById("ps-modeli");
+  var modelsHead = document.querySelector(".ps-models__head");
+  var modelsGrid = document.querySelector(".ps-models__grid");
+  var firstModel = modelsGrid && modelsGrid.querySelector(".ps-model");
+  var ctaSection = document.querySelector(".ps-cta");
+  function arrangeSections() {
+    if (!stepsSection || !modelsSection || !ctaSection) return;
+    if (mobileQuery.matches) {
+      if (hero) hero.appendChild(stepsSection);
+      if (modelsHead && firstModel) firstModel.insertBefore(modelsHead, firstModel.firstChild);
+    } else {
+      ctaSection.parentNode.insertBefore(stepsSection, ctaSection);
+      if (modelsHead && modelsGrid) modelsGrid.parentNode.insertBefore(modelsHead, modelsGrid);
+    }
+  }
+  arrangeSections();
+  if (mobileQuery.addEventListener) mobileQuery.addEventListener("change", arrangeSections);
+  else if (mobileQuery.addListener) mobileQuery.addListener(arrangeSections);
+
   /* ----- 3. Kako započinjemo saradnju: tačno sinhronizovana animacija dot + linija + tekst -----
      Redosled: tačkica 1 + tekst 1 odmah; linija 1 se iscrtava; kad stigne do tačkice 2,
      tačkica 2 i tekst 2 se pojavljuju; linija 2 se iscrtava; kad stigne do tačkice 3,
-     tačkica 3 i tekst 3 se pojavljuju. Ukupno ~2,5s, samo jednom. */
-  var stepsSection = document.getElementById("psSteps");
-  if (stepsSection) {
-    var steps = Array.prototype.slice.call(stepsSection.querySelectorAll(".ps-step"));
+     tačkica 3 i tekst 3 se pojavljuju. Ukupno ~2,5s, samo jednom. Nezavisno od toga
+     gde se blok trenutno nalazi u stranici (desktop zasebna sekcija, telefon na vrhu
+     "Saradnja prema Vašem poslovanju"). */
+  var stepsRowEl = document.querySelector(".ps-steps__row");
+  if (stepsRowEl) {
+    var steps = Array.prototype.slice.call(stepsRowEl.querySelectorAll(".ps-step"));
 
     function showAllInstantly() {
       steps.forEach(function (s) { s.classList.add("is-active", "is-drawing"); });
@@ -47,11 +71,11 @@ document.addEventListener("DOMContentLoaded", function () {
         entries.forEach(function (entry) {
           if (entry.isIntersecting) {
             runSequence();
-            stepsObserver.unobserve(stepsSection);
+            stepsObserver.unobserve(stepsRowEl);
           }
         });
       }, { threshold: 0.3 });
-      stepsObserver.observe(stepsSection);
+      stepsObserver.observe(stepsRowEl);
     }
   }
 });
