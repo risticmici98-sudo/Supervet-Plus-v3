@@ -444,6 +444,7 @@ function syncFirstRowHeight() {
   if (!grid) return;
   grid.style.gridAutoRows = "";
   if (window.matchMedia("(max-width: 767px)").matches) { syncMobileHeadSpace(grid); return; }
+  if (window.matchMedia("(min-width: 768px) and (max-width: 1024px) and (orientation: portrait)").matches) return;
   var top = grid.getBoundingClientRect().top;
   var remaining = Math.round(window.innerHeight - top);
   grid.style.gridAutoRows = (remaining > 80 ? remaining : 80) + "px";
