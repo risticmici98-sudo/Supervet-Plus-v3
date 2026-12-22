@@ -2078,6 +2078,9 @@ body.modal-open { overflow: hidden; }
   .container { padding-inline: 16px; }
   .hero__coop-card { font-size: 9.8px; gap: 5px; }
   .hero__btns .sv-btn, .products-teaser__btns .sv-btn, .biz__btns .sv-btn, .vb__text--mobile .vb__btns .sv-btn { font-size: 12px; }
+}
+
+@media (max-width: 359px) {
   .pcard-grid { grid-template-columns: minmax(0,1fr); }
   .svc-grid { grid-template-columns: minmax(0,1fr); }
 }
